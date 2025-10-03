@@ -1,0 +1,84 @@
+@font-face{
+    font-family: Modern;
+    src: url(./Modern\ Thrash\ Demo.otf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, 
+body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+
+#herobar{
+    padding: 20px 30px;
+}
+
+#herobar a{
+    text-decoration: none;
+    color: white;
+    padding-right: 35px;
+}
+
+#main>h1{
+    color: white;
+    font-family: modern;
+    font-size: 195px;
+    padding-left:105px;
+    font-weight: 100;
+    background-image: linear-gradient(to top,rgba(114, 6, 142, 0.967),white);
+    background-clip: text;
+    color: transparent;
+}
+
+#leftbottom{
+    color: white;
+    position: absolute;
+    left: 5%;
+    bottom: 5%;
+    font-size: 15px;
+    width: 50%;
+}
+
+#leftbottom p{
+    margin: px 0px 2px 0px;
+}
+
+#leftbottom h3{
+     font-family: modern;
+     font-weight: 100;
+}
+
+#img1{
+    position: absolute;
+    top: 63%;
+    left: 54%;
+    width: 180px;
+    height: 250px;
+    border-radius: 10px;
+}
+
+
+#img3{
+    position: absolute;
+    top: 47%;
+    left: 65%;
+    width: 180px;
+    height: 290px;
+    border-radius: 10px;
+}
+
+#img2{
+    position: absolute;
+    top: 15%;
+    left: 75%;
+    width: 260px;
+    height: 360px;
+    border-radius: 10px;
+}
